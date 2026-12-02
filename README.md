@@ -1,3 +1,5 @@
+
+```python
 class Haya:
     interests = [
         "Artificial Intelligence",
@@ -13,5 +15,4 @@ class Haya:
     mindset = "Question everything"
     curiosity = float("inf")
     is_human = True  # for now
-
-
+```
